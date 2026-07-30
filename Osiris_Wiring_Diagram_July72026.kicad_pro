@@ -257,7 +257,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "UPDATED_AMP_FINAL.kicad_pro",
+    "filename": "Osiris_Wiring_Diagram_July72026.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -424,8 +424,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "UPDATED_AMP_FINAL.kicad_sch",
-        "name": "UPDATED_AMP_FINAL",
+        "filename": "Osiris_Wiring_Diagram_July72026.kicad_sch",
+        "name": "Osiris_Wiring_Diagram_July72026",
         "uuid": "c8670e12-ad6c-4b49-8b51-4929353a883f"
       }
     ],
@@ -435,7 +435,7 @@
   "sheets": [
     [
       "c8670e12-ad6c-4b49-8b51-4929353a883f",
-      "UPDATED_AMP_FINAL"
+      "Osiris_Wiring_Diagram_July72026"
     ]
   ],
   "text_variables": {},
