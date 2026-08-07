@@ -2811,7 +2811,7 @@
 	)
 	(text "SERVO"
 		(exclude_from_sim no)
-		(at 445.77 752.602 90)
+		(at 438.15 752.602 90)
 		(effects
 			(font
 				(face "Barlow")
@@ -5337,12 +5337,6 @@
 		(uuid "9e624a2a-9eed-4602-8406-7c9a52ef7ea8")
 	)
 	(junction
-		(at 195.58 632.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a7da290c-6f29-4a7b-beec-f675ba4ce741")
-	)
-	(junction
 		(at 205.74 542.29)
 		(diameter 0)
 		(color 221 133 0 1)
@@ -5451,6 +5445,17 @@
 	)
 	(wire
 		(pts
+			(xy 195.58 360.68) (xy 195.58 519.43)
+		)
+		(stroke
+			(width 0.381)
+			(type default)
+			(color 221 133 0 1)
+		)
+		(uuid "0314d2fb-e726-48d6-813f-60e66f1efcfc")
+	)
+	(wire
+		(pts
 			(xy 453.39 842.01) (xy 422.91 842.01)
 		)
 		(stroke
@@ -5547,17 +5552,6 @@
 			(color 221 133 0 1)
 		)
 		(uuid "07befdf6-775e-4e56-8f9f-413663b645a2")
-	)
-	(wire
-		(pts
-			(xy 194.31 359.41) (xy 194.31 632.46)
-		)
-		(stroke
-			(width 0.381)
-			(type default)
-			(color 221 133 0 1)
-		)
-		(uuid "08726b74-555a-473c-99f0-89215f5c90b5")
 	)
 	(wire
 		(pts
@@ -5726,7 +5720,7 @@
 	)
 	(wire
 		(pts
-			(xy 396.24 774.7) (xy 439.42 774.7)
+			(xy 396.24 774.7) (xy 431.8 774.7)
 		)
 		(stroke
 			(width 0.381)
@@ -6078,7 +6072,7 @@
 	)
 	(wire
 		(pts
-			(xy 396.24 772.16) (xy 436.88 772.16)
+			(xy 396.24 772.16) (xy 429.26 772.16)
 		)
 		(stroke
 			(width 0.381)
@@ -6397,7 +6391,7 @@
 	)
 	(wire
 		(pts
-			(xy 396.24 718.82) (xy 440.69 718.82)
+			(xy 396.24 718.82) (xy 433.07 718.82)
 		)
 		(stroke
 			(width 0.381)
@@ -6416,17 +6410,6 @@
 			(color 72 72 72 1)
 		)
 		(uuid "3e271f6c-422f-46cc-a81e-11a644cb06ce")
-	)
-	(wire
-		(pts
-			(xy 195.58 632.46) (xy 223.52 632.46)
-		)
-		(stroke
-			(width 0.381)
-			(type default)
-			(color 221 133 0 1)
-		)
-		(uuid "3e3d4369-3d6c-474f-8d98-9b8d91a62322")
 	)
 	(wire
 		(pts
@@ -6485,7 +6468,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 665.48) (xy 222.25 665.48)
+			(xy 217.17 665.48) (xy 223.52 665.48)
 		)
 		(stroke
 			(width 0.381)
@@ -6793,6 +6776,17 @@
 	)
 	(wire
 		(pts
+			(xy 194.31 359.41) (xy 194.31 518.16)
+		)
+		(stroke
+			(width 0.381)
+			(type default)
+			(color 221 133 0 1)
+		)
+		(uuid "58dce64b-f7d7-4229-a62c-cc1a9eee92b3")
+	)
+	(wire
+		(pts
 			(xy 313.69 148.59) (xy 313.69 138.43)
 		)
 		(stroke
@@ -6812,6 +6806,17 @@
 			(color 0 0 255 1)
 		)
 		(uuid "5b23315e-bd83-4354-a7e6-ffb824e08a60")
+	)
+	(wire
+		(pts
+			(xy 195.58 519.43) (xy 223.52 519.43)
+		)
+		(stroke
+			(width 0.381)
+			(type default)
+			(color 221 133 0 1)
+		)
+		(uuid "5ba53532-7535-4b53-a8fe-66bdf8319f5a")
 	)
 	(wire
 		(pts
@@ -6925,7 +6930,7 @@
 	)
 	(wire
 		(pts
-			(xy 396.24 775.97) (xy 440.69 775.97)
+			(xy 396.24 775.97) (xy 433.07 775.97)
 		)
 		(stroke
 			(width 0.381)
@@ -7002,7 +7007,7 @@
 	)
 	(wire
 		(pts
-			(xy 396.24 716.28) (xy 438.15 716.28)
+			(xy 396.24 716.28) (xy 430.53 716.28)
 		)
 		(stroke
 			(width 0.381)
@@ -7255,7 +7260,7 @@
 	)
 	(wire
 		(pts
-			(xy 439.42 774.7) (xy 439.42 717.55)
+			(xy 431.8 774.7) (xy 431.8 717.55)
 		)
 		(stroke
 			(width 0.381)
@@ -7387,7 +7392,7 @@
 	)
 	(wire
 		(pts
-			(xy 440.69 718.82) (xy 440.69 775.97)
+			(xy 433.07 718.82) (xy 433.07 775.97)
 		)
 		(stroke
 			(width 0.381)
@@ -7541,7 +7546,7 @@
 	)
 	(wire
 		(pts
-			(xy 436.88 772.16) (xy 436.88 715.01)
+			(xy 429.26 772.16) (xy 429.26 715.01)
 		)
 		(stroke
 			(width 0.381)
@@ -7860,7 +7865,7 @@
 	)
 	(wire
 		(pts
-			(xy 438.15 773.43) (xy 438.15 716.28)
+			(xy 430.53 773.43) (xy 430.53 716.28)
 		)
 		(stroke
 			(width 0.381)
@@ -7937,7 +7942,7 @@
 	)
 	(wire
 		(pts
-			(xy 396.24 715.01) (xy 436.88 715.01)
+			(xy 396.24 715.01) (xy 429.26 715.01)
 		)
 		(stroke
 			(width 0.381)
@@ -8003,7 +8008,18 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 664.21) (xy 222.25 664.21)
+			(xy 194.31 518.16) (xy 223.52 518.16)
+		)
+		(stroke
+			(width 0.381)
+			(type default)
+			(color 221 133 0 1)
+		)
+		(uuid "a4ad9ee5-6780-45bf-a99a-bff165dfcc11")
+	)
+	(wire
+		(pts
+			(xy 215.9 664.21) (xy 223.52 664.21)
 		)
 		(stroke
 			(width 0.381)
@@ -9147,7 +9163,7 @@
 	)
 	(wire
 		(pts
-			(xy 396.24 717.55) (xy 439.42 717.55)
+			(xy 396.24 717.55) (xy 431.8 717.55)
 		)
 		(stroke
 			(width 0.381)
@@ -9210,17 +9226,6 @@
 			(color 221 133 0 1)
 		)
 		(uuid "f3d52d76-8038-4614-a671-ec6d82b9d5c9")
-	)
-	(wire
-		(pts
-			(xy 195.58 360.68) (xy 195.58 632.46)
-		)
-		(stroke
-			(width 0.381)
-			(type default)
-			(color 221 133 0 1)
-		)
-		(uuid "f5490e67-28cf-4004-9391-5a69901ece09")
 	)
 	(wire
 		(pts
@@ -9312,7 +9317,7 @@
 	)
 	(wire
 		(pts
-			(xy 396.24 773.43) (xy 438.15 773.43)
+			(xy 396.24 773.43) (xy 430.53 773.43)
 		)
 		(stroke
 			(width 0.381)
@@ -9862,7 +9867,7 @@
 			(uuid "1a1539ac-7cca-4389-8d36-6ca51be39f83")
 		)
 		(instances
-			(project "Osiris_Wiring_Diagram_July292026"
+			(project "Osiris_Wiring_Diagram_Aug32026"
 				(path "/c8670e12-ad6c-4b49-8b51-4929353a883f"
 					(reference "BT1")
 					(unit 1)
@@ -9950,7 +9955,7 @@
 					(unit 1)
 				)
 			)
-			(project "Osiris_Wiring_Diagram_July292026"
+			(project "Osiris_Wiring_Diagram_Aug32026"
 				(path "/c8670e12-ad6c-4b49-8b51-4929353a883f"
 					(reference "BT?")
 					(unit 1)
@@ -10032,7 +10037,7 @@
 			(uuid "ee426f6a-4847-47d8-8c77-71ed57d71851")
 		)
 		(instances
-			(project "Osiris_Wiring_Diagram_July292026"
+			(project "Osiris_Wiring_Diagram_Aug32026"
 				(path "/c8670e12-ad6c-4b49-8b51-4929353a883f"
 					(reference "BT3")
 					(unit 1)
@@ -10109,7 +10114,7 @@
 			)
 		)
 		(instances
-			(project "Osiris_Wiring_Diagram_July292026"
+			(project "Osiris_Wiring_Diagram_Aug32026"
 				(path "/c8670e12-ad6c-4b49-8b51-4929353a883f"
 					(reference "SW1")
 					(unit 1)
@@ -10185,7 +10190,7 @@
 			)
 		)
 		(instances
-			(project "Osiris_Wiring_Diagram_July292026"
+			(project "Osiris_Wiring_Diagram_Aug32026"
 				(path "/c8670e12-ad6c-4b49-8b51-4929353a883f"
 					(reference "F1")
 					(unit 1)
@@ -10267,7 +10272,7 @@
 			(uuid "d21de4b0-3358-419e-8d3f-fc19a27f6e8b")
 		)
 		(instances
-			(project "Osiris_Wiring_Diagram_July292026"
+			(project "Osiris_Wiring_Diagram_Aug32026"
 				(path "/c8670e12-ad6c-4b49-8b51-4929353a883f"
 					(reference "BT2")
 					(unit 1)
@@ -10343,7 +10348,7 @@
 			)
 		)
 		(instances
-			(project "Osiris_Wiring_Diagram_July292026"
+			(project "Osiris_Wiring_Diagram_Aug32026"
 				(path "/c8670e12-ad6c-4b49-8b51-4929353a883f"
 					(reference "E-Fuse4")
 					(unit 1)
@@ -10427,7 +10432,7 @@
 			(uuid "8c7b3248-c64f-4614-b23f-1521dee7902e")
 		)
 		(instances
-			(project "Osiris_Wiring_Diagram_July292026"
+			(project "Osiris_Wiring_Diagram_Aug32026"
 				(path "/c8670e12-ad6c-4b49-8b51-4929353a883f"
 					(reference "R3")
 					(unit 1)
@@ -10511,7 +10516,7 @@
 			(uuid "eacf3ada-8380-479a-82f7-6177cb8bed70")
 		)
 		(instances
-			(project "Osiris_Wiring_Diagram_July292026"
+			(project "Osiris_Wiring_Diagram_Aug32026"
 				(path "/c8670e12-ad6c-4b49-8b51-4929353a883f"
 					(reference "R6")
 					(unit 1)
@@ -10587,7 +10592,7 @@
 			)
 		)
 		(instances
-			(project "Osiris_Wiring_Diagram_July292026"
+			(project "Osiris_Wiring_Diagram_Aug32026"
 				(path "/c8670e12-ad6c-4b49-8b51-4929353a883f"
 					(reference "F8")
 					(unit 1)
@@ -10663,7 +10668,7 @@
 			)
 		)
 		(instances
-			(project "Osiris_Wiring_Diagram_July292026"
+			(project "Osiris_Wiring_Diagram_Aug32026"
 				(path "/c8670e12-ad6c-4b49-8b51-4929353a883f"
 					(reference "SW4")
 					(unit 1)
@@ -10739,7 +10744,7 @@
 			)
 		)
 		(instances
-			(project "Osiris_Wiring_Diagram_July292026"
+			(project "Osiris_Wiring_Diagram_Aug32026"
 				(path "/c8670e12-ad6c-4b49-8b51-4929353a883f"
 					(reference "E-Fuse2")
 					(unit 1)
@@ -10827,7 +10832,7 @@
 					(unit 1)
 				)
 			)
-			(project "Osiris_Wiring_Diagram_July292026"
+			(project "Osiris_Wiring_Diagram_Aug32026"
 				(path "/c8670e12-ad6c-4b49-8b51-4929353a883f"
 					(reference "BT?")
 					(unit 1)
@@ -10903,7 +10908,7 @@
 			)
 		)
 		(instances
-			(project "Osiris_Wiring_Diagram_July292026"
+			(project "Osiris_Wiring_Diagram_Aug32026"
 				(path "/c8670e12-ad6c-4b49-8b51-4929353a883f"
 					(reference "F5")
 					(unit 1)
@@ -10987,7 +10992,7 @@
 			(uuid "58752508-496f-4c2e-976d-15da7ebdfd18")
 		)
 		(instances
-			(project "Osiris_Wiring_Diagram_July292026"
+			(project "Osiris_Wiring_Diagram_Aug32026"
 				(path "/c8670e12-ad6c-4b49-8b51-4929353a883f"
 					(reference "R5")
 					(unit 1)
@@ -11075,7 +11080,7 @@
 					(unit 1)
 				)
 			)
-			(project "Osiris_Wiring_Diagram_July292026"
+			(project "Osiris_Wiring_Diagram_Aug32026"
 				(path "/c8670e12-ad6c-4b49-8b51-4929353a883f"
 					(reference "BT?")
 					(unit 1)
@@ -11159,7 +11164,7 @@
 			(uuid "c6f17af2-a89b-4338-8bce-a5d393995cea")
 		)
 		(instances
-			(project "Osiris_Wiring_Diagram_July292026"
+			(project "Osiris_Wiring_Diagram_Aug32026"
 				(path "/c8670e12-ad6c-4b49-8b51-4929353a883f"
 					(reference "R4")
 					(unit 1)
@@ -11235,7 +11240,7 @@
 			)
 		)
 		(instances
-			(project "Osiris_Wiring_Diagram_July292026"
+			(project "Osiris_Wiring_Diagram_Aug32026"
 				(path "/c8670e12-ad6c-4b49-8b51-4929353a883f"
 					(reference "F2")
 					(unit 1)
@@ -11312,7 +11317,7 @@
 			)
 		)
 		(instances
-			(project "Osiris_Wiring_Diagram_July292026"
+			(project "Osiris_Wiring_Diagram_Aug32026"
 				(path "/c8670e12-ad6c-4b49-8b51-4929353a883f"
 					(reference "SW5")
 					(unit 1)
@@ -11388,7 +11393,7 @@
 			)
 		)
 		(instances
-			(project "Osiris_Wiring_Diagram_July292026"
+			(project "Osiris_Wiring_Diagram_Aug32026"
 				(path "/c8670e12-ad6c-4b49-8b51-4929353a883f"
 					(reference "E-Fuse1")
 					(unit 1)
@@ -11465,7 +11470,7 @@
 			)
 		)
 		(instances
-			(project "Osiris_Wiring_Diagram_July292026"
+			(project "Osiris_Wiring_Diagram_Aug32026"
 				(path "/c8670e12-ad6c-4b49-8b51-4929353a883f"
 					(reference "SW2")
 					(unit 1)
